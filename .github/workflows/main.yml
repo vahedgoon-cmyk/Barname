@@ -14,7 +14,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -q barname_rooz_man_mobile_build.zip -d unpacked
+          unzip -q barname_rooz_man_mobile_build_with_icon.zip -d unpacked
           cp -a unpacked/barname_rooz_man_mobile/. .
           rm -f .github/workflows/android.yml
 
